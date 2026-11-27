@@ -169,6 +169,6 @@ https://hub.docker.com/r/subhrosapple/nodejs-demo-app
 
 ---
 
-**Project:** DevOps Internship Task 1  
+**Project:** DevOps Task 1  
 **Task:** Automate Code Deployment Using CI/CD Pipeline  
 **Status:** Successfully Completed
